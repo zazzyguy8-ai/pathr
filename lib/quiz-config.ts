@@ -1,0 +1,162 @@
+import type { QuizStep } from "./types";
+
+export const quizSteps: QuizStep[] = [
+  {
+    key: "age",
+    question: "How old are you?",
+    subtitle: "This helps us find age-appropriate paths",
+    type: "single",
+    options: [
+      { label: "14–17", emoji: "🌱", value: "14-17" },
+      { label: "18–22", emoji: "🚀", value: "18-22" },
+      { label: "23–30", emoji: "💼", value: "23-30" },
+      { label: "30+", emoji: "🏔️", value: "30+" },
+    ],
+  },
+  {
+    key: "country",
+    question: "Where do you live?",
+    subtitle: "We'll tailor opportunities to your region",
+    type: "single",
+    options: [
+      { label: "USA", emoji: "🇺🇸", value: "usa" },
+      { label: "Europe", emoji: "🇪🇺", value: "europe" },
+      { label: "UK", emoji: "🇬🇧", value: "uk" },
+      { label: "Other", emoji: "🌍", value: "other" },
+    ],
+  },
+  {
+    key: "city",
+    question: "What best describes your area?",
+    subtitle: "Some paths work better in certain environments",
+    type: "single",
+    options: [
+      { label: "Big city", emoji: "🏙️", value: "big-city" },
+      { label: "Small city", emoji: "🏘️", value: "small-city" },
+      { label: "Suburb", emoji: "🏡", value: "suburb" },
+      { label: "Rural", emoji: "🌾", value: "rural" },
+    ],
+  },
+  {
+    key: "languages",
+    question: "What languages do you speak?",
+    subtitle: "Select all that apply",
+    type: "multi",
+    options: [
+      { label: "English", emoji: "🇬🇧", value: "english" },
+      { label: "Spanish", emoji: "🇪🇸", value: "spanish" },
+      { label: "German", emoji: "🇩🇪", value: "german" },
+      { label: "Other", emoji: "🗣️", value: "other" },
+    ],
+  },
+  {
+    key: "salaryGoal",
+    question: "What's your income goal?",
+    subtitle: "Monthly, after taxes",
+    type: "single",
+    options: [
+      { label: "€500–1K", emoji: "💰", value: "500-1000" },
+      { label: "€1K–2K", emoji: "💰💰", value: "1000-2000" },
+      { label: "€2K–5K", emoji: "💎", value: "2000-5000" },
+      { label: "€5K+", emoji: "🏆", value: "5000+" },
+    ],
+  },
+  {
+    key: "personality",
+    question: "How would you describe yourself?",
+    subtitle: "There's no wrong answer",
+    type: "single",
+    options: [
+      { label: "Introvert", emoji: "🌙", value: "introvert" },
+      { label: "Ambivert", emoji: "⚖️", value: "ambivert" },
+      { label: "Extrovert", emoji: "☀️", value: "extrovert" },
+    ],
+  },
+  {
+    key: "workMode",
+    question: "Online or offline work?",
+    subtitle: "What feels more natural to you?",
+    type: "single",
+    options: [
+      { label: "Online", emoji: "💻", value: "online" },
+      { label: "Offline", emoji: "🏢", value: "offline" },
+      { label: "Hybrid", emoji: "🔄", value: "hybrid" },
+    ],
+  },
+  {
+    key: "remotePreference",
+    question: "How do you feel about remote work?",
+    type: "single",
+    options: [
+      { label: "Fully remote", emoji: "🏠", value: "fully-remote" },
+      { label: "Mostly remote", emoji: "☕", value: "mostly-remote" },
+      { label: "Sometimes", emoji: "🔀", value: "sometimes" },
+      { label: "Office", emoji: "🏢", value: "office" },
+    ],
+  },
+  {
+    key: "workLifeBalance",
+    question: "Work-life balance matters to you?",
+    subtitle: "Slide to show your priority",
+    type: "slider",
+    sliderLabels: ["Grind hard 💪", "Chill life 🌴"],
+  },
+  {
+    key: "workType",
+    question: "What kind of work excites you?",
+    type: "single",
+    options: [
+      { label: "Creative", emoji: "🎨", value: "creative" },
+      { label: "Technical", emoji: "⚙️", value: "technical" },
+      { label: "People", emoji: "🤝", value: "people" },
+      { label: "Hands-on", emoji: "🔧", value: "hands-on" },
+    ],
+  },
+  {
+    key: "willingnessToStudy",
+    question: "How much are you willing to study?",
+    subtitle: "To reach your dream career",
+    type: "single",
+    options: [
+      { label: "Not at all", emoji: "😅", value: "none" },
+      { label: "A few months", emoji: "📚", value: "months" },
+      { label: "1–2 years", emoji: "🎓", value: "1-2-years" },
+      { label: "Whatever it takes", emoji: "🏆", value: "unlimited" },
+    ],
+  },
+  {
+    key: "socialComfort",
+    question: "How do you prefer to work with others?",
+    type: "single",
+    options: [
+      { label: "Solo", emoji: "🐺", value: "solo" },
+      { label: "Small team", emoji: "👥", value: "small-team" },
+      { label: "Big team", emoji: "🏟️", value: "big-team" },
+      { label: "Public-facing", emoji: "🎤", value: "public" },
+    ],
+  },
+  {
+    key: "dreamLifestyle",
+    question: "What's your dream lifestyle?",
+    subtitle: "Pick what resonates most",
+    type: "single",
+    options: [
+      { label: "Travel freely", emoji: "✈️", value: "travel" },
+      { label: "Stable home", emoji: "🏡", value: "stable" },
+      { label: "City buzz", emoji: "🌃", value: "city" },
+      { label: "Nature & peace", emoji: "🌿", value: "nature" },
+    ],
+  },
+  {
+    key: "workEnvironment",
+    question: "Ideal work environment?",
+    subtitle: "Last question!",
+    type: "single",
+    options: [
+      { label: "From home", emoji: "🛋️", value: "home" },
+      { label: "Cool office", emoji: "🏢", value: "office" },
+      { label: "Outdoors", emoji: "🌳", value: "outdoors" },
+      { label: "Anywhere", emoji: "🌎", value: "anywhere" },
+    ],
+  },
+];
